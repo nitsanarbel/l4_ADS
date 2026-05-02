@@ -1,0 +1,38 @@
+|                          |
+|:-------------------------|
+| title: "My first Quarto" |
+| author: Nitsan Arbel     |
+| date: 02/05/2026         |
+
+```{r}
+#this is a code chunck using the insert "add code chunk"
+
+```
+
+```{r}
+#this is a code chunck using ctrl + alt + I}
+```
+
+```{r}
+#this is a code chunk using typing 
+```
+
+# Quarto is cool!
+
+```{r,include=FALSE}
+dotchart(mtcars$mpg,labels=row.names(mtcars),cex=.7,
+          main="Gas Milage for Car Models", 
+          xlab="Miles Per Gallon")
+```
+
+*Nitsan **Arbel*** `314702002` [BGU Link](https://www.bgu.ac.il/)
+
++-----------+------------+
+| Nunbers 1 | Numbers 2  |
++===========+============+
+| # 1       | ## 2       |
++-----------+------------+
+| ### 3     | #### 4     |
++-----------+------------+
+| ##### 5   | ###### 6   |
++-----------+------------+
